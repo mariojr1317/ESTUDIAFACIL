@@ -22,7 +22,7 @@ Primera versión de la página web de ESTUDIAFÁCIL, un servicio de apoyo acadé
 
 ## Configuración del correo
 
-El formulario usa FormSubmit para enviar las solicitudes. El destinatario principal configurado es yamilethlaralm87@gmail.com; las copias se envían a yamilethlaralm68@gmail.com y 20404940@clases.edu.sv.
+El formulario usa FormSubmit para enviar las solicitudes. El destinatario principal configurado es yamilethlaralm68@gmail.com; las copias se envían a yamilethlaralm87@gmail.com y 20404940@clases.edu.sv.
 
 **Activación necesaria:** antes de que empiecen a llegar las solicitudes normalmente, el primer envío debe activar el formulario desde el mensaje de confirmación que FormSubmit envía al correo principal. Revisa también la carpeta de spam. Los otros destinatarios pueden requerir confirmación según el servicio.
 
