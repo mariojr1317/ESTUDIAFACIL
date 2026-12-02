@@ -1,31 +1,42 @@
 # ESTUDIAFÁCIL
 
-### Tu aliado académico en cada etapa
+**Tu aliado académico en cada etapa.**
 
-¿Tienes poco tiempo para realizar tus tareas, investigaciones o proyectos académicos?
+Primera versión de la página web de ESTUDIAFÁCIL, un servicio de apoyo académico con atención personalizada.
 
-¡En **EstudiaFácil** te ayudamos!
+## Funciones incluidas
 
-Somos un servicio de apoyo académico dirigido a estudiantes de todos los niveles educativos, desde parvularia hasta la universidad.
+- Página de presentación adaptable a móviles y Chromebook.
+- Catálogo de servicios.
+- Explicación del proceso de solicitud.
+- Formulario para recopilar solicitudes de clientes.
+- Preparación y copia de un resumen de solicitud.
+- Enlace de WhatsApp opcional, activable al configurar el número oficial.
 
-## Nuestros servicios
+## Publicar con GitHub Pages
 
-- Tareas y trabajos escolares.
-- Investigaciones académicas.
-- Trabajos universitarios.
-- Ensayos, resúmenes y cuestionarios.
-- Presentaciones en PowerPoint.
-- Elaboración y edición de documentos en Word.
-- Guías de estudio y material didáctico.
-- Apoyo en proyectos y exposiciones.
+1. En GitHub, abre **Settings → Pages**.
+2. En **Build and deployment**, selecciona **Deploy from a branch**.
+3. Elige la rama **main** y la carpeta **/(root)**.
+4. Guarda los cambios y espera a que GitHub publique el sitio.
+
+## Configuración pendiente
+
+Abre `app.js` y reemplaza el valor vacío de `WHATSAPP_NUMBER` por el número oficial de contacto, con código de país y sin símbolos. Ejemplo de formato: `50370000000`.
+
+## Importante: estado de esta versión
+
+Esta es una primera versión frontend. El formulario prepara y permite copiar la solicitud en el navegador, pero todavía **no guarda pedidos en una base de datos ni los envía automáticamente a los administradores**. Para recibir solicitudes en un panel administrativo real se necesita conectar un backend y configurar autenticación, almacenamiento y permisos.
+
+Tampoco hay pagos en línea ni cuentas de clientes en esta versión. No introduzcas datos sensibles en el formulario.
+
+## Servicios
+
+- Investigaciones y apoyo en búsqueda de fuentes.
+- Documentos, ensayos y resúmenes.
+- Presentaciones.
+- Guías y materiales de estudio.
+- Proyectos académicos.
 - Corrección ortográfica y formato APA.
 
-## Nuestro compromiso
-
-Ofrecer atención personalizada, calidad, responsabilidad, confidencialidad y entregas puntuales.
-
----
-
-### ESTUDIAFÁCIL
-
-**Porque tu tiempo también vale y tus metas merecen cumplirse.**
+El servicio debe fomentar el aprendizaje y la participación del estudiante, respetando las normas académicas de cada institución.
