@@ -1,6 +1,6 @@
 // ESTUDIAFÁCIL: formulario de solicitudes
-const FORM_ENDPOINT = "https://formsubmit.co/ajax/yamilethlaralm87@gmail.com";
-const COPY_RECIPIENTS = "yamilethlaralm68@gmail.com,20404940@clases.edu.sv";
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/yamilethlaralm68@gmail.com";
+const COPY_RECIPIENTS = "yamilethlaralm87@gmail.com,20404940@clases.edu.sv";
 
 document.addEventListener("DOMContentLoaded", () => {
   const menuToggle = document.querySelector("#menuToggle");
