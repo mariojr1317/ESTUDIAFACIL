@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b72">
+  <meta name="description" content="ESTUDIAFÁCIL: apoyo académico personalizado para estudiantes de todos los niveles. Solicita información sobre nuestros servicios.">
+  <title>ESTUDIAFÁCIL | Tu aliado académico</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="ESTUDIAFÁCIL, inicio">
+      <img src="assets/logo.svg" alt="" width="44" height="44">
+      <span>ESTUDIA<span class="brand-accent">FÁCIL</span><small>Tu aliado académico</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#servicios">Servicios</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#nosotros">Nosotros</a>
+      <a class="nav-cta" href="#solicitud">Solicitar servicio</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> APOYO ACADÉMICO PERSONALIZADO</span>
+        <h1>Tus metas académicas merecen <span>llegar más lejos.</span></h1>
+        <p>Te acompañamos con investigaciones, documentos, presentaciones y recursos académicos. Cuéntanos qué necesitas y nuestro equipo te orientará.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#solicitud">Solicitar un servicio <span>→</span></a>
+          <a class="button button-quiet" href="#servicios">Conocer servicios</a>
+        </div>
+        <div class="hero-note"><span class="check">✓</span> Atención personalizada · Desde parvularia hasta universidad</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustración de útiles académicos">
+        <div class="art-glow"></div>
+        <div class="floating-card card-top"><span class="mini-icon">✦</span><span><b>Ideas que avanzan</b><small>Apoyo en cada etapa</small></span></div>
+        <div class="study-board">
+          <div class="board-top"><span></span><span></span><span></span><b>MI ESPACIO ACADÉMICO</b></div>
+          <div class="book-stack"><div class="book book-blue"></div><div class="book book-yellow"></div><div class="book book-coral"></div></div>
+          <div class="paper"><div class="paper-symbol">✎</div><b>¡Vamos paso a paso!</b><i></i><i></i><i class="short"></i><div class="paper-check">✓</div></div>
+          <div class="pencil">✎</div>
+        </div>
+        <div class="floating-card card-bottom"><span class="round-check">✓</span><span><b>Tu proyecto, en marcha</b><small>Estamos para orientarte</small></span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Características del servicio">
+      <div><b>01</b><span>Atención personalizada</span></div>
+      <div><b>02</b><span>Distintos niveles educativos</span></div>
+      <div><b>03</b><span>Comunicación directa</span></div>
+    </section>
+
+    <section class="section services-section" id="servicios">
+      <div class="section-heading">
+        <span class="eyebrow">LO QUE PODEMOS HACER</span>
+        <h2>Soluciones para tus <span>necesidades académicas.</span></h2>
+        <p>Explora nuestros servicios y envíanos los detalles para recibir atención de nuestro equipo.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon icon-blue">⌕</div><h3>Investigaciones</h3><p>Apoyo para organizar información, consultar fuentes y estructurar investigaciones.</p></article>
+        <article class="service-card"><div class="service-icon icon-yellow">▤</div><h3>Documentos y ensayos</h3><p>Redacción, revisión, resúmenes, cuestionarios y formato de documentos.</p></article>
+        <article class="service-card"><div class="service-icon icon-coral">▥</div><h3>Presentaciones</h3><p>Diseño y organización de diapositivas para exposiciones y proyectos.</p></article>
+        <article class="service-card"><div class="service-icon icon-green">✎</div><h3>Guías y material de estudio</h3><p>Recursos didácticos, guías de repaso y materiales para aprender.</p></article>
+        <article class="service-card"><div class="service-icon icon-purple">⌘</div><h3>Proyectos académicos</h3><p>Orientación para planificar, organizar y desarrollar proyectos.</p></article>
+        <article class="service-card"><div class="service-icon icon-orange">✓</div><h3>Corrección y formato APA</h3><p>Revisión ortográfica, presentación y organización de referencias.</p></article>
+      </div>
+    </section>
+
+    <section class="process-section" id="como-funciona">
+      <div class="section process-layout">
+        <div class="section-heading process-heading">
+          <span class="eyebrow">FÁCIL Y DIRECTO</span>
+          <h2>¿Cómo funciona <span>ESTUDIAFÁCIL?</span></h2>
+          <p>Nos cuentas lo que necesitas. Nuestro equipo revisa tu solicitud y se comunica contigo para explicarte los siguientes pasos.</p>
+          <a class="button button-primary" href="#solicitud">Comenzar solicitud <span>→</span></a>
+        </div>
+        <div class="steps">
+          <div class="step"><div class="step-number">1</div><div><h3>Cuéntanos qué necesitas</h3><p>Completa el formulario con el tipo de servicio, nivel e instrucciones.</p></div></div>
+          <div class="step"><div class="step-number">2</div><div><h3>Revisamos tu solicitud</h3><p>Un administrador revisará los detalles y se pondrá en contacto contigo.</p></div></div>
+          <div class="step"><div class="step-number">3</div><div><h3>Recibe una propuesta</h3><p>Te informaremos sobre disponibilidad, precio, plazo y alcance antes de confirmar.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section request-section" id="solicitud">
+      <div class="request-intro">
+        <span class="eyebrow">ESTAMOS PARA AYUDARTE</span>
+        <h2>Cuéntanos sobre tu <span>proyecto.</span></h2>
+        <p>Completa el formulario. Prepararemos un resumen para que puedas enviarlo al equipo de ESTUDIAFÁCIL.</p>
+        <div class="contact-note"><span>✉</span><div><b>Atención directa</b><small>Un administrador revisará los detalles y te orientará.</small></div></div>
+      </div>
+      <form class="request-form" id="requestForm">
+        <div class="form-title"><h3>Solicitud de servicio</h3><p>Los campos marcados con * son obligatorios.</p></div>
+        <div class="form-row">
+          <label>Nombre *<input name="name" autocomplete="name" required maxlength="80" placeholder="Tu nombre"></label>
+          <label>Medio de contacto *<input name="contact" required maxlength="100" placeholder="WhatsApp o correo"></label>
+        </div>
+        <div class="form-row">
+          <label>Nivel educativo *
+            <select name="level" required>
+              <option value="">Selecciona tu nivel</option><option>Parvularia</option><option>Educación básica</option><option>Educación media</option><option>Educación superior / Universidad</option><option>Otro</option>
+            </select>
+          </label>
+          <label>Servicio que necesitas *
+            <select name="service" required>
+              <option value="">Selecciona un servicio</option><option>Investigación</option><option>Documento o ensayo</option><option>Presentación</option><option>Guía o material de estudio</option><option>Proyecto académico</option><option>Corrección y formato APA</option><option>Otro</option>
+            </select>
+          </label>
+        </div>
+        <label>Describe lo que necesitas *<textarea name="details" required minlength="10" maxlength="1500" rows="5" placeholder="Explica las instrucciones, tema y requisitos. No incluyas contraseñas ni información privada."></textarea></label>
+        <label>Fecha en que lo necesitas<input name="deadline" type="date"></label>
+        <label class="consent"><input type="checkbox" required> Confirmo que los datos son correctos y acepto que el equipo me contacte sobre esta solicitud.</label>
+        <button class="button button-primary submit-button" type="submit">Preparar mi solicitud <span>→</span></button>
+        <p class="form-footnote">Enviar una solicitud no confirma una contratación ni un precio. El equipo primero revisará tu caso.</p>
+        <div class="form-result" id="formResult" role="status" aria-live="polite" hidden></div>
+      </form>
+    </section>
+
+    <section class="closing-cta" id="nosotros">
+      <div><span class="eyebrow">ESTUDIAFÁCIL</span><h2>Tu tiempo también vale y tus metas merecen cumplirse.</h2><p>Apoyo académico con atención personalizada en cada etapa.</p></div>
+      <a class="button button-light" href="#solicitud">Solicitar información <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#inicio"><img src="assets/logo.svg" alt="" width="40" height="40"><span>ESTUDIA<span class="brand-accent">FÁCIL</span><small>Tu aliado académico</small></span></a>
+    <p>© <span id="year"></span> ESTUDIAFÁCIL. Todos los derechos reservados.</p>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+</body>
+</html>
