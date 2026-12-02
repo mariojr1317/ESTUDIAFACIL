@@ -1,5 +1,7 @@
-// Configura aquí el WhatsApp oficial del negocio cuando esté disponible.
-const WHATSAPP_NUMBER = ""; // Ejemplo: 50370000000 (código de país + número, sin + ni espacios)
+// Envío automático de solicitudes de ESTUDIAFÁCIL mediante FormSubmit.
+// El primer envío activa el destinatario principal: debe confirmarse desde su correo.
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/yamilethlaralm87@gmail.com";
+const COPY_RECIPIENTS = "yamilethlaralm68@gmail.com,20404940@clases.edu.sv";
 
 const menuToggle = document.querySelector("#menuToggle");
 const mainNav = document.querySelector("#mainNav");
@@ -16,66 +18,47 @@ document.querySelector("#year").textContent = new Date().getFullYear();
 
 const form = document.querySelector("#requestForm");
 const result = document.querySelector("#formResult");
-form?.addEventListener("submit", event => {
+const submitButton = form?.querySelector('button[type="submit"]');
+
+form?.addEventListener("submit", async event => {
   event.preventDefault();
   if (!form.reportValidity()) return;
+
   const data = new FormData(form);
-  const summary = [
-    "SOLICITUD DE SERVICIO — ESTUDIAFÁCIL",
-    "",
-    "Nombre: " + data.get("name"),
-    "Contacto: " + data.get("contact"),
-    "Nivel educativo: " + data.get("level"),
-    "Servicio: " + data.get("service"),
-    "Fecha solicitada: " + (data.get("deadline") || "No especificada"),
-    "",
-    "Detalles:",
-    data.get("details")
-  ].join("\n");
+  const submission = {
+    _subject: "Nueva solicitud de servicio — ESTUDIAFÁCIL",
+    _cc: COPY_RECIPIENTS,
+    _template: "table",
+    nombre: data.get("name"),
+    contacto: data.get("contact"),
+    nivel_educativo: data.get("level"),
+    servicio: data.get("service"),
+    fecha_solicitada: data.get("deadline") || "No especificada",
+    detalles: data.get("details")
+  };
 
   result.hidden = false;
-  result.textContent = "Tu solicitud está preparada. " +
-    (WHATSAPP_NUMBER
-      ? "Puedes enviarla al equipo por WhatsApp con el botón que aparecerá abajo."
-      : "Copia el resumen y compártelo con el administrador de ESTUDIAFÁCIL. El contacto oficial todavía debe configurarse.");
+  result.textContent = "Enviando tu solicitud a ESTUDIAFÁCIL…";
+  submitButton.disabled = true;
+  submitButton.textContent = "Enviando…";
 
-  let actions = result.querySelector(".result-actions");
-  if (!actions) {
-    actions = document.createElement("div");
-    actions.className = "result-actions";
-    actions.style.cssText = "display:flex;gap:10px;flex-wrap:wrap;margin-top:12px";
-    result.append(actions);
-  }
-  actions.replaceChildren();
-
-  const copyButton = document.createElement("button");
-  copyButton.type = "button";
-  copyButton.className = "button button-primary";
-  copyButton.textContent = "Copiar solicitud";
-  copyButton.addEventListener("click", async () => {
-    try {
-      await navigator.clipboard.writeText(summary);
-      copyButton.textContent = "¡Copiada!";
-    } catch {
-      const area = document.createElement("textarea");
-      area.value = summary;
-      document.body.append(area);
-      area.select();
-      document.execCommand("copy");
-      area.remove();
-      copyButton.textContent = "¡Copiada!";
+  try {
+    const response = await fetch(FORM_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(submission)
+    });
+    const answer = await response.json();
+    if (!response.ok || answer.success !== "true" && answer.success !== true) {
+      throw new Error(answer.message || "No se pudo confirmar el envío.");
     }
-  });
-  actions.append(copyButton);
-
-  if (WHATSAPP_NUMBER) {
-    const sendLink = document.createElement("a");
-    sendLink.className = "button button-primary";
-    sendLink.href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(summary);
-    sendLink.target = "_blank";
-    sendLink.rel = "noopener noreferrer";
-    sendLink.textContent = "Enviar por WhatsApp";
-    actions.append(sendLink);
+    result.textContent = "¡Solicitud enviada! Se ha enviado al correo principal y a los dos correos en copia. El equipo de ESTUDIAFÁCIL podrá revisarla y ponerse en contacto contigo.";
+    form.reset();
+  } catch (error) {
+    result.textContent = "No se pudo enviar la solicitud. Comprueba tu conexión e inténtalo de nuevo. Si es el primer envío, el destinatario principal debe activar el formulario desde el correo de confirmación de FormSubmit. Detalle: " + error.message;
+  } finally {
+    submitButton.disabled = false;
+    submitButton.innerHTML = 'Enviar solicitud <span>→</span>';
   }
-  result.scrollIntoView({behavior:"smooth",block:"center"});
+  result.scrollIntoView({ behavior: "smooth", block: "center" });
 });
