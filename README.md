@@ -9,9 +9,9 @@ Primera versión de la página web de ESTUDIAFÁCIL, un servicio de apoyo acadé
 - Página de presentación adaptable a móviles y Chromebook.
 - Catálogo de servicios.
 - Explicación del proceso de solicitud.
-- Formulario para recopilar solicitudes de clientes.
-- Preparación y copia de un resumen de solicitud.
-- Enlace de WhatsApp opcional, activable al configurar el número oficial.
+- Formulario para enviar solicitudes desde la aplicación.
+- Notificaciones por correo al destinatario principal y a dos direcciones en copia.
+- Confirmación visual del resultado del envío.
 
 ## Publicar con GitHub Pages
 
@@ -20,15 +20,19 @@ Primera versión de la página web de ESTUDIAFÁCIL, un servicio de apoyo acadé
 3. Elige la rama **main** y la carpeta **/(root)**.
 4. Guarda los cambios y espera a que GitHub publique el sitio.
 
-## Configuración pendiente
+## Configuración del correo
 
-Abre `app.js` y reemplaza el valor vacío de `WHATSAPP_NUMBER` por el número oficial de contacto, con código de país y sin símbolos. Ejemplo de formato: `50370000000`.
+El formulario usa FormSubmit para enviar las solicitudes. El destinatario principal configurado es yamilethlaralm87@gmail.com; las copias se envían a yamilethlaralm68@gmail.com y 20404940@clases.edu.sv.
 
-## Importante: estado de esta versión
+**Activación necesaria:** antes de que empiecen a llegar las solicitudes normalmente, el primer envío debe activar el formulario desde el mensaje de confirmación que FormSubmit envía al correo principal. Revisa también la carpeta de spam. Los otros destinatarios pueden requerir confirmación según el servicio.
 
-Esta es una primera versión frontend. El formulario prepara y permite copiar la solicitud en el navegador, pero todavía **no guarda pedidos en una base de datos ni los envía automáticamente a los administradores**. Para recibir solicitudes en un panel administrativo real se necesita conectar un backend y configurar autenticación, almacenamiento y permisos.
+## Privacidad y límites de esta versión
 
-Tampoco hay pagos en línea ni cuentas de clientes en esta versión. No introduzcas datos sensibles en el formulario.
+- Los datos del formulario se transmiten a FormSubmit para su entrega por correo. No incluyas contraseñas, documentos de identidad, direcciones particulares ni información sensible.
+- Las direcciones de correo configuradas en el JavaScript son visibles para cualquiera que inspeccione el código público.
+- Esta versión no incluye cuentas, panel administrativo, base de datos propia ni pagos en línea.
+- El envío de una solicitud no confirma una contratación, precio o fecha de entrega; el equipo debe revisar y acordar esos detalles.
+- El servicio debe fomentar el aprendizaje y la participación del estudiante, respetando las normas académicas de cada institución.
 
 ## Servicios
 
@@ -38,5 +42,3 @@ Tampoco hay pagos en línea ni cuentas de clientes en esta versión. No introduz
 - Guías y materiales de estudio.
 - Proyectos académicos.
 - Corrección ortográfica y formato APA.
-
-El servicio debe fomentar el aprendizaje y la participación del estudiante, respetando las normas académicas de cada institución.
